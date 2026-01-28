@@ -1,0 +1,50 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f0eb;
+  text-align: center;
+}
+
+header {
+  background: #6f4e37;
+  color: white;
+  padding: 20px;
+}
+
+.menu {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 30px;
+}
+
+.coffee {
+  background: white;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+}
+
+.coffee img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.coffee h3 {
+  margin: 10px 0 5px;
+}
+
+.coffee span {
+  display: block;
+  font-size: 18px;
+  color: #6f4e37;
+  font-weight: bold;
+}
+
+footer {
+  background: #6f4e37;
+  color: white;
+  padding: 10px;
+}
